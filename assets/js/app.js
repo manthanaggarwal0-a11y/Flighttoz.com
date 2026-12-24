@@ -103,15 +103,7 @@ const AIRLINES = [
   { code:"LX", name:"SWISS", logo:"swiss.png" },
   { code:"AF", name:"Air France", logo:"air-france.png" },
   { code:"KL", name:"KLM", logo:"klm.png" },
-  { code:"DL", name:"Delta Air Lines", logo:"delta.png" },
-  { code:"BA", name:"British Airways", logo:"british-airways.svg" },
-  { code:"VS", name:"Virgin Atlantic", logo:"virgin-atlantic.svg" },
-  { code:"TK", name:"Turkish Airlines", logo:"turkish.svg" },
-  { code:"CX", name:"Cathay Pacific", logo:"cathay.svg" },
-  { code:"SQ", name:"Singapore Airlines", logo:"singapore.svg" },
-  { code:"WS", name:"WestJet", logo:"westjet.svg" },
-  { code:"TS", name:"Air Transat", logo:"air-transat.svg" },
-  { code:"6E", name:"IndiGo", logo:"indigo.svg" }
+  { code:"DL", name:"Delta Air Lines", logo:"delta.png" }
 ];
 
 document.getElementById('airlineStrip').innerHTML = AIRLINES.map(a => `
