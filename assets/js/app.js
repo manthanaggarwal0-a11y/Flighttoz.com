@@ -31,7 +31,7 @@ const AIRPORTS = [
   ["MAA","Chennai","Chennai Intl"],["HYD","Hyderabad","Rajiv Gandhi"],["CCU","Kolkata","Netaji Subhas Chandra Bose"],
   ["AMD","Ahmedabad","Sardar Vallabhbhai Patel"],["COK","Kochi","Cochin Intl"],["PNQ","Pune","Pune"],
   ["GOI","Goa","Dabolim"],["GOX","Goa","Manohar Intl (Mopa)"],["TRV","Thiruvananthapuram","Trivandrum"],["ATQ","Amritsar","Sri Guru Ram Dass"],
-  ["IXC","Chandigarh","Shaheed Bhagat Singh"],["JAI","Jaipur","Jaipur Intl"],["LKO","Lucknow","Chaudhary Charan Singh"],
+  ["IXC","Chandigarh","Shaheed Bhagat Singh"],["JAI","Jaipur","Jaipur Intl"],["LKO","Lucknow","Chaudhary Charan Singh"],["VTZ","Visakhapatnam","Visakhapatnam Intl"],["PAT","Patna","Jay Prakash Narayan"],["BBI","Bhubaneswar","Biju Patnaik"],["IXM","Madurai","Madurai"],["CJB","Coimbatore","Coimbatore Intl"],["IDR","Indore","Devi Ahilya Bai Holkar"],["NAG","Nagpur","Dr. Babasaheb Ambedkar"],["GAU","Guwahati","Lokpriya Gopinath Bordoloi"],["VGA","Vijayawada","Vijayawada"],["TIR","Tirupati","Tirupati"],["IXB","Bagdogra","Bagdogra"],["SXR","Srinagar","Sheikh ul-Alam"],["STV","Surat","Surat"],["RPR","Raipur","Swami Vivekananda"],
   // USA
   ["JFK","New York","John F. Kennedy"],["EWR","Newark","Newark Liberty"],["LGA","New York","LaGuardia"],
   ["LAX","Los Angeles","Los Angeles Intl"],["SFO","San Francisco","San Francisco Intl"],["ORD","Chicago","O'Hare"],
@@ -40,7 +40,7 @@ const AIRPORTS = [
   // Canada
   ["YYZ","Toronto","Pearson"],["YVR","Vancouver","Vancouver Intl"],["YUL","Montréal","Trudeau"],
   ["YYC","Calgary","Calgary Intl"],["YOW","Ottawa","Macdonald–Cartier"],["YEG","Edmonton","Edmonton Intl"],
-  ["YWG","Winnipeg","Winnipeg Intl"]
+  ["YWG","Winnipeg","Winnipeg Intl"],["YHZ","Halifax","Halifax Stanfield"],["YYJ","Victoria","Victoria Intl"],["YQR","Regina","Regina Intl"],["YXE","Saskatoon","Saskatoon Intl"],["YLW","Kelowna","Kelowna Intl"],["YQB","Quebec City","Quebec City Jean Lesage"],["YYT","St. John's","St. John's Intl"],["YHM","Hamilton","Hamilton Intl"],["YKF","Kitchener-Waterloo","Region of Waterloo Intl"],["YXU","London (Canada)","London Intl"]
 ];
 const airportLabel = (code) => {
   const a = AIRPORTS.find(x => x[0] === code);
@@ -103,7 +103,15 @@ const AIRLINES = [
   { code:"LX", name:"SWISS", logo:"swiss.png" },
   { code:"AF", name:"Air France", logo:"air-france.png" },
   { code:"KL", name:"KLM", logo:"klm.png" },
-  { code:"DL", name:"Delta Air Lines", logo:"delta.png" }
+  { code:"DL", name:"Delta Air Lines", logo:"delta.png" },
+  { code:"BA", name:"British Airways", logo:"british-airways.svg" },
+  { code:"VS", name:"Virgin Atlantic", logo:"virgin-atlantic.svg" },
+  { code:"TK", name:"Turkish Airlines", logo:"turkish.svg" },
+  { code:"CX", name:"Cathay Pacific", logo:"cathay.svg" },
+  { code:"SQ", name:"Singapore Airlines", logo:"singapore.svg" },
+  { code:"WS", name:"WestJet", logo:"westjet.svg" },
+  { code:"TS", name:"Air Transat", logo:"air-transat.svg" },
+  { code:"6E", name:"IndiGo", logo:"indigo.svg" }
 ];
 
 document.getElementById('airlineStrip').innerHTML = AIRLINES.map(a => `
